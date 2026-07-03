@@ -1,9 +1,9 @@
 from fastapi import HTTPException, status
 from sqlalchemy.orm import Session
 
-from src.core.security import create_access_token, hash_password, verify_password
-from src.models.user import User
-from src.repositories.users import UserRepository
+from backend.src.core.security import create_access_token, hash_password, verify_password
+from backend.src.models.user import User
+from backend.src.repositories.users import UserRepository
 
 
 class AuthService:
